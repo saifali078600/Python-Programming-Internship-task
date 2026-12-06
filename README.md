@@ -1,4 +1,4 @@
-odeAlpha Python Programming Internship
+CodeAlpha Python Programming Internship
 
 Intern: Saif Ali
 Student ID: CA/DF1/432280
